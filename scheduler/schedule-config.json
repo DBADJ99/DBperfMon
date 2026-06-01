@@ -1,0 +1,24 @@
+{
+  "schedule": {
+    "enabled": true,
+    "frequency": "daily",
+    "time": "02:00",
+    "timezone": "UTC",
+    "description": "SQL Server Performance Analysis - Daily at 2 AM"
+  },
+  "execution": {
+    "mode": "full",
+    "timeout_minutes": 30,
+    "continue_on_error": false
+  },
+  "notifications": {
+    "enabled": false,
+    "email_on_error": false,
+    "email_recipients": []
+  },
+  "retention": {
+    "keep_reports_days": 90,
+    "keep_metrics_days": 30,
+    "archive_old_reports": true
+  }
+}
